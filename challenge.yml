@@ -1,0 +1,24 @@
+name: "House of Animals"
+author: "@jacuteglinomes"
+category: pwn
+description: "Весёлая ферма<br><br>Создатель таска: @jacuteglinomes"
+value: 500
+type: dynamic
+
+image: .
+
+extra:
+    initial: 500
+    decay: 8
+    minimum: 100
+
+
+connection_info: nc ctf.deflix.ru 9104
+
+files:
+    - files/task.zip
+
+flags:
+    - SSL_CTF{n3_pr1dum41_fl4g_sajndjnadsldmkml}
+
+version: "0.1"
